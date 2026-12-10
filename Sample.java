@@ -4,6 +4,5 @@ class Sample
     {
      System.out.println("Welcome to DevOps");
      System.out.println("Configuring github webhook");
-      int a=10;
     }
   }
